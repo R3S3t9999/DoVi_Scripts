@@ -60,7 +60,7 @@ Need a visual walkthrough? Watch the [installation tutorial](https://youtu.be/wb
 
 Dolby tools can be found here:
 
-- https://customer.dolby.com/content-creation-and-delivery/dolby-vision-professional-tools
+- https://customer.dolby.com/content-creation-and-delivery/dolby-vision-professional-tools   * version 6.0.0 not supported yet.
 
 [The EAE folder is only needed for 7.1 EC3 encoding.](https://github.com/R3S3t9999/DoVi_Scripts/blob/main/TOOLS%20%26%20INSTALLATION)
 
