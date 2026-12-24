@@ -45,7 +45,7 @@ Need a visual walkthrough? Watch the [installation tutorial](https://youtu.be/wb
 - Python libraries: open a command window and paste:
 
   ```
-  pip install opencv-python colour-science scikit-image matplotlib numpy colour opencv-python-headless PyQt5 OpenImageIO plotly pyyaml librosa scipy soundfile openpyxl tkinterdnd2
+  pip install opencv-python colour-science scikit-image matplotlib numpy colour opencv-python-headless PyQt5 OpenImageIO plotly pyyaml librosa scipy soundfile openpyxl tkinterdnd2 imagecodecs pillow-jxl-plugin
   ```
 
   **If the heatmap workflow still fails, install Python 3.9 as well.**
